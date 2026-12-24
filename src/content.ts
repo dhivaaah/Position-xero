@@ -35,9 +35,9 @@ export const why:Item[]=[
 {title:'No lock-in contracts',text:'Month-to-month agreements only.'},
 {title:'Full transparency',text:'Every rand and decision in plain-English reports.'}];
 export const steps:Item[]=[
-{title:'Say hello on WhatsApp',text:'Describe your business. Replies within 24 hours.',href:WA},
+{title:'Say hello on WhatsApp',text:'Describe your business. Start with a conversation about your business and goals.',href:WA},
 {title:'Your plan, in writing',text:'Scope, price and timeline before you agree.'},
-{title:'Live, then looked after',text:'Package sites go live within 7 days of receiving your details.'}];
+{title:'Live, then looked after',text:'Agree the scope and timeline before the work begins.'}];
 export const industries=['Service businesses & trades','Healthcare practices','Online stores','Industrial & engineering'];
 export const markets:Item[]=[
 ['SEO, South Africa','/seo-south-africa'],['Web developers, South Africa','/web-design-south-africa'],['Click-to-WhatsApp ads','/packages#more'],['Pretoria & Centurion','/web-design-pretoria'],['Johannesburg & East Rand','/web-design-johannesburg'],['AI SEO, South Africa','/ai-seo-south-africa']].map(([title,p])=>({title,text:'',href:BASE+p}));
